@@ -1,67 +1,42 @@
-# Sahana System — Enterprise Website Redesign
+# Shakeel Qureshi | Selected Web & UI/UX Projects
+Senior UI/UX Designer · Front-end & WordPress Developer · 10+ years of experience
 
-**UI/UX · Custom WordPress development · Creative front-end**
+A curated portfolio of twelve projects, grouped by industry. Case studies include public-facing context and documented contributions where confirmed. Client source code is excluded.
 
-[View the live website](https://www.sahanasystem.com/)
+> Portfolio index approved. Sahana is a confirmed case study; the other eleven entries are project listings with draft case-study details, pending confirmation of individual contributions and technology stacks.
 
-![Sahana System project cover](sahana-system/01-cover.jpg)
+## AI, IT & Technology
 
-## Overview
+| Project | Focus | Links |
+|---|---|---|
+| [![Sahana Systems cover](sahana-system/01-cover.jpg)](sahana-system/README.md) | **Sahana Systems** — Enterprise digital experience | [Case study](sahana-system/README.md) · [Live website](https://www.sahanasystem.com/) |
+| [![BIM Services cover](bim-services/cover.jpg)](bim-services/README.md) | **BIM Services** — BIM services website | [Case study](bim-services/README.md) · [Live website](https://bim-services.us) |
+| [![Aorbis cover](aorbis/cover.jpg)](aorbis/README.md) | **Aorbis** — Product discovery experience | [Case study](aorbis/README.md) · [Live website](https://aorbis.com/) |
+| [![Elyoku cover](elyoku/cover.jpg)](elyoku/README.md) | **Elyoku** — Premium product experience | [Case study](elyoku/README.md) · [Live website](https://elyoku.com/) |
+| [![RDAEP cover](rdaep/cover.jpg)](rdaep/README.md) | **RDAEP** — Architecture & engineering | [Case study](rdaep/README.md) · [Live website](https://www.rdaep.com/) |
+| [![PayApps cover](payapps/cover.jpg)](payapps/README.md) | **PayApps** — SaaS marketing website | [Case study](payapps/README.md) · [Live website](https://www.payapps.ai/) |
 
-The project focused on modernising a corporate technology website with a consistent visual identity, structured navigation, responsive layouts and a maintainable content-management architecture.
+## Engineering & Industrial
 
-## My responsibilities
+| Project | Focus | Links |
+|---|---|---|
+| [![Aerocraft Engineering cover](aerocraft-engineering/cover.jpg)](aerocraft-engineering/README.md) | **Aerocraft Engineering** — Engineering corporate website | [Case study](aerocraft-engineering/README.md) · [Live website](https://www.aerocraftengineering.com/) |
+| [![Deurco cover](deurco/cover.jpg)](deurco/README.md) | **Deurco** — Industrial website showcase | [Case study](deurco/README.md) · [Live website](https://deurco.com/) |
 
-- UI/UX refinement for corporate, service, industry and editorial pages.
-- Custom WordPress child-theme implementation and reusable ACF-driven sections.
-- Responsive header, footer, mega menu, and global hero configurations.
-- Interactive front-end experiences using GSAP, ScrollTrigger, Lenis and Three.js.
-- Cross-device troubleshooting, content migration, layout refinements and caching compatibility checks.
+## Hospitality & Construction
 
-## Technical architecture
+| Project | Focus | Links |
+|---|---|---|
+| [![The Parterre cover](the-parterre/cover.jpg)](the-parterre/README.md) | **The Parterre** — Hospitality website | [Case study](the-parterre/README.md) · [Live website](https://theparterre.in/) |
+| [![Aakar Infras cover](aakar-infras/cover.jpg)](aakar-infras/README.md) | **Aakar Infras** — Construction website showcase | [Case study](aakar-infras/README.md) · [Live website](https://aakarinfras.in/) |
 
-| Layer | Approach |
-|---|---|
-| CMS | WordPress with custom child theme |
-| Content modelling | ACF Pro, repeaters, custom post types and reusable section definitions |
-| Presentation | HTML, CSS, JavaScript and responsive layouts |
-| Motion | GSAP, ScrollTrigger, Lenis and Three.js |
-| Navigation | Dynamic mega menu, sticky header and content discovery |
-| Editorial | Case studies, news and blog templates |
-| Quality | Responsive testing, media fallback and cache compatibility |
+## E-commerce & Nonprofit
 
-### Modular publishing workflow
-
-Content editors configure structured fields and reusable sections in WordPress; shared templates render the selected layouts, visual settings and content consistently. This reduces reliance on duplicated page layouts and supports maintainability.
-
-## Design and development highlights
-
-- Global hero variations: canvas-based, photographic overlay and grid-based layouts.
-- Reusable sections for service content, technology lists, case studies, FAQs and calls to action.
-- Corporate visual hierarchy with dark surfaces and restrained gold accents.
-- Responsive layout tuning across desktop, tablet and mobile.
-- Progressive media fallback and loading-state refinements for motion-heavy sections.
-
-## Outcome
-
-The work delivered a reusable content architecture and interactive corporate website implementation. Performance, conversion and business impact figures are not included because independently verified measurements were not supplied.
+| Project | Focus | Links |
+|---|---|---|
+| [![Loombastic Studios cover](loombastic-studios/cover.jpg)](loombastic-studios/README.md) | **Loombastic Studios** — Creative commerce website | [Case study](loombastic-studios/README.md) · [Live website](https://loombasticstudios.com/) |
+| [![Infosahay cover](infosahay/cover.jpg)](infosahay/README.md) | **Infosahay** — Social impact information portal | [Case study](infosahay/README.md) · [Live website](https://infosahay.in/) |
 
 ## Confidentiality
 
-This repository is intended as a documentation-only portfolio showcase. Client source code, credentials, internal URLs, administrative screenshots and proprietary configuration are excluded. Only approved public-facing visuals are included.
-
-**Role:** Senior UI/UX & front-end / WordPress designer and developer  
-**Portfolio:** [Behance](https://www.behance.net/shakeelqureshi-ui-ux/)
-
-
-## Visual case study
-
-![Desktop website capture](sahana-system/03-desktop.jpg)
-
-![Services page capture](sahana-system/04-services.jpg)
-
-![Responsive presentation — conceptual mobile illustration](sahana-system/05-responsive.jpg)
-
-![Technical architecture](sahana-system/07-technical.jpg)
-
-The mobile illustration is conceptual, not a live mobile screenshot. The desktop captures show the public website in December 2026.
+This portfolio is a documentation-only showcase. No client source code or proprietary configuration is included.
