@@ -40,3 +40,19 @@ A curated portfolio of twelve projects, grouped by industry. Case studies includ
 ## Confidentiality
 
 This portfolio is a documentation-only showcase. No client source code or proprietary configuration is included.
+
+---
+
+## Previous UI/UX & Application Design Projects
+
+Selected earlier design work showcasing digital products and user interface design. These entries are separate from the twelve website projects above.
+
+| Project | Design focus | Portfolio link |
+|---|---|---|
+| **Orion — SaaS Web Application** | SaaS application UI/UX | [View on Behance](https://www.behance.net/gallery/241931815/SaaS-Web-Application-UIUX-Design) |
+| **Smart Laundry Management** | Management application UI/UX | [Behance portfolio](https://www.behance.net/shakeelqureshi-ui-ux/) |
+| **Enhance Your Present & Invest in Your Future** | Financial UI/UX design | [Behance portfolio](https://www.behance.net/shakeelqureshi-ui-ux/) |
+| **Customer Support System** | Application design and customer experience | [View on Behance](https://www.behance.net/gallery/164360661/Customer-Support-System) |
+| **Movies and Entertainment** | Entertainment UI/UX design | [View on Behance](https://www.behance.net/gallery/164274675/Movies-and-Entertainment) |
+
+Original cover artwork and detailed case studies are pending retrieval. Individual Behance links are retained from earlier portfolio records and have not been reverified; two entries link to the general portfolio rather than individual project pages. No client source code is included.
